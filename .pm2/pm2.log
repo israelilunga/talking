@@ -1,0 +1,464 @@
+2026-04-26T06:00:32: PM2 log: ===============================================================================
+2026-04-26T06:00:32: PM2 log: --- New PM2 Daemon started ----------------------------------------------------
+2026-04-26T06:00:32: PM2 log: Time                 : Sun Apr 26 2026 06:00:32 GMT+0000 (Coordinated Universal Time)
+2026-04-26T06:00:32: PM2 log: PM2 version          : 6.0.14
+2026-04-26T06:00:32: PM2 log: Node.js version      : 24.14.1
+2026-04-26T06:00:32: PM2 log: Current arch         : x64
+2026-04-26T06:00:32: PM2 log: PM2 home             : /root/.pm2
+2026-04-26T06:00:32: PM2 log: PM2 PID file         : /root/.pm2/pm2.pid
+2026-04-26T06:00:32: PM2 log: RPC socket file      : /root/.pm2/rpc.sock
+2026-04-26T06:00:32: PM2 log: BUS socket file      : /root/.pm2/pub.sock
+2026-04-26T06:00:32: PM2 log: Application log path : /root/.pm2/logs
+2026-04-26T06:00:32: PM2 log: Worker Interval      : 30000
+2026-04-26T06:00:32: PM2 log: Process dump file    : /root/.pm2/dump.pm2
+2026-04-26T06:00:32: PM2 log: Concurrent actions   : 2
+2026-04-26T06:00:32: PM2 log: SIGTERM timeout      : 1600
+2026-04-26T06:00:32: PM2 log: Runtime Binary       : /usr/bin/node
+2026-04-26T06:00:32: PM2 log: ===============================================================================
+2026-04-26T06:00:32: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:32: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:33: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:33: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:33: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:33: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:33: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:33: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:34: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:34: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:34: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:34: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:34: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:34: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:35: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:35: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:35: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:35: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:35: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:35: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:36: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:36: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:36: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:36: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:36: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:36: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:37: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:37: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:37: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:37: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:37: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:37: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:38: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:38: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:38: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:38: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:38: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:38: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:39: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:39: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:39: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:39: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:39: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:39: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:39: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:39: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:00:39: PM2 log: App [revival-talk:0] online
+2026-04-26T06:00:40: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:00:40: PM2 log: Script /usr/bin/npm had too many unstable restarts (16). Stopped. "errored"
+2026-04-26T06:22:56: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:22:56: PM2 log: App [revival-talk:0] online
+2026-04-26T06:22:56: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:22:56: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:22:56: PM2 log: App [revival-talk:0] online
+2026-04-26T06:22:57: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:22:57: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:22:57: PM2 log: App [revival-talk:0] online
+2026-04-26T06:22:57: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:22:57: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:22:57: PM2 log: App [revival-talk:0] online
+2026-04-26T06:22:58: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:22:58: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:22:58: PM2 log: App [revival-talk:0] online
+2026-04-26T06:22:58: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:22:58: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:22:58: PM2 log: App [revival-talk:0] online
+2026-04-26T06:22:59: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:22:59: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:22:59: PM2 log: App [revival-talk:0] online
+2026-04-26T06:22:59: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:22:59: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:22:59: PM2 log: App [revival-talk:0] online
+2026-04-26T06:23:00: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:23:00: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:23:00: PM2 log: App [revival-talk:0] online
+2026-04-26T06:23:00: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:23:00: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:23:00: PM2 log: App [revival-talk:0] online
+2026-04-26T06:23:01: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:23:01: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:23:01: PM2 log: App [revival-talk:0] online
+2026-04-26T06:23:01: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:23:01: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:23:01: PM2 log: App [revival-talk:0] online
+2026-04-26T06:23:02: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:23:02: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:23:02: PM2 log: App [revival-talk:0] online
+2026-04-26T06:23:02: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:23:02: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:23:02: PM2 log: App [revival-talk:0] online
+2026-04-26T06:23:02: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:23:02: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:23:02: PM2 log: App [revival-talk:0] online
+2026-04-26T06:23:03: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:23:03: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:23:03: PM2 log: App [revival-talk:0] online
+2026-04-26T06:23:03: PM2 log: App [revival-talk:0] exited with code [1] via signal [SIGINT]
+2026-04-26T06:23:03: PM2 log: Script /usr/bin/npm had too many unstable restarts (16). Stopped. "errored"
+2026-04-26T06:47:29: PM2 log: Stopping app:revival-talk id:0
+2026-04-26T06:47:29: PM2 error: app=revival-talk id=0 does not have a pid
+2026-04-26T06:47:56: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:47:56: PM2 log: App [revival-talk:0] online
+2026-04-26T06:55:23: PM2 log: Stopping app:revival-talk id:0
+2026-04-26T06:55:23: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T06:55:23: PM2 log: pid=58051 msg=process killed
+2026-04-26T06:56:09: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T06:56:09: PM2 log: App [revival-talk:0] online
+2026-04-26T07:04:05: PM2 log: Stopping app:revival-talk id:0
+2026-04-26T07:04:05: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T07:04:05: PM2 log: pid=58266 msg=process killed
+2026-04-26T07:04:05: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T07:04:05: PM2 log: App [revival-talk:0] online
+2026-04-26T07:10:28: PM2 log: Stopping app:revival-talk id:0
+2026-04-26T07:10:28: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T07:10:28: PM2 log: pid=58360 msg=process killed
+2026-04-26T07:10:28: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T07:10:28: PM2 log: App [revival-talk:0] online
+2026-04-26T07:52:18: PM2 log: Stopping app:revival-talk id:0
+2026-04-26T07:52:18: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T07:52:18: PM2 log: pid=58535 msg=process killed
+2026-04-26T07:52:18: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T07:52:18: PM2 log: App [revival-talk:0] online
+2026-04-26T08:07:57: PM2 log: Stopping app:revival-talk id:0
+2026-04-26T08:07:57: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:07:57: PM2 log: pid=59087 msg=process killed
+2026-04-26T08:07:57: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:07:58: PM2 log: App [revival-talk:0] online
+2026-04-26T08:15:06: PM2 log: Stopping app:revival-talk id:0
+2026-04-26T08:15:06: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:15:06: PM2 log: pid=59354 msg=process killed
+2026-04-26T08:15:06: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:15:06: PM2 log: App [revival-talk:0] online
+2026-04-26T08:17:59: PM2 log: Stopping app:revival-talk id:0
+2026-04-26T08:17:59: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:17:59: PM2 log: pid=59692 msg=process killed
+2026-04-26T08:18:09: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:09: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:13: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:13: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:13: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:16: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:16: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:16: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:19: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:19: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:19: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:22: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:22: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:22: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:25: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:25: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:25: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:28: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:28: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:28: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:31: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:31: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:31: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:34: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:34: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:34: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:37: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:37: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:37: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:40: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:40: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:40: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:43: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:43: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:43: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:46: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:46: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:46: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:50: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:50: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:50: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:53: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:53: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:53: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:56: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:56: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:56: PM2 log: App [revival-talk:0] online
+2026-04-26T08:18:59: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:18:59: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:18:59: PM2 log: App [revival-talk:0] online
+2026-04-26T08:19:02: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:19:02: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:19:02: PM2 log: App [revival-talk:0] online
+2026-04-26T08:19:05: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:19:05: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:19:05: PM2 log: App [revival-talk:0] online
+2026-04-26T08:19:08: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:19:08: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:19:08: PM2 log: App [revival-talk:0] online
+2026-04-26T08:19:11: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:19:11: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:19:11: PM2 log: App [revival-talk:0] online
+2026-04-26T08:19:14: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:19:14: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:19:14: PM2 log: App [revival-talk:0] online
+2026-04-26T08:19:17: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:19:17: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:19:17: PM2 log: App [revival-talk:0] online
+2026-04-26T08:19:20: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:19:20: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:19:20: PM2 log: App [revival-talk:0] online
+2026-04-26T08:19:23: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:19:23: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:19:23: PM2 log: App [revival-talk:0] online
+2026-04-26T08:19:26: PM2 log: Stopping app:revival-talk id:0
+2026-04-26T08:19:26: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:19:26: PM2 log: pid=60064 msg=process killed
+2026-04-26T08:19:26: PM2 log: PM2 successfully stopped
+2026-04-26T08:19:48: PM2 log: ===============================================================================
+2026-04-26T08:19:48: PM2 log: --- New PM2 Daemon started ----------------------------------------------------
+2026-04-26T08:19:48: PM2 log: Time                 : Sun Apr 26 2026 08:19:48 GMT+0000 (Coordinated Universal Time)
+2026-04-26T08:19:48: PM2 log: PM2 version          : 6.0.14
+2026-04-26T08:19:48: PM2 log: Node.js version      : 24.14.1
+2026-04-26T08:19:48: PM2 log: Current arch         : x64
+2026-04-26T08:19:48: PM2 log: PM2 home             : /root/.pm2
+2026-04-26T08:19:48: PM2 log: PM2 PID file         : /root/.pm2/pm2.pid
+2026-04-26T08:19:48: PM2 log: RPC socket file      : /root/.pm2/rpc.sock
+2026-04-26T08:19:48: PM2 log: BUS socket file      : /root/.pm2/pub.sock
+2026-04-26T08:19:48: PM2 log: Application log path : /root/.pm2/logs
+2026-04-26T08:19:48: PM2 log: Worker Interval      : 30000
+2026-04-26T08:19:48: PM2 log: Process dump file    : /root/.pm2/dump.pm2
+2026-04-26T08:19:48: PM2 log: Concurrent actions   : 2
+2026-04-26T08:19:48: PM2 log: SIGTERM timeout      : 1600
+2026-04-26T08:19:48: PM2 log: Runtime Binary       : /usr/bin/node
+2026-04-26T08:19:48: PM2 log: ===============================================================================
+2026-04-26T08:19:48: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:19:48: PM2 log: App [revival-talk:0] online
+2026-04-26T08:19:51: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:19:51: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:19:51: PM2 log: App [revival-talk:0] online
+2026-04-26T08:19:54: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:19:54: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:19:54: PM2 log: App [revival-talk:0] online
+2026-04-26T08:19:57: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:19:57: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:19:57: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:00: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:00: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:00: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:03: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:03: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:03: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:06: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:06: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:06: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:09: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:09: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:09: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:12: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:12: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:12: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:15: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:15: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:15: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:19: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:19: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:19: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:22: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:22: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:22: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:25: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:25: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:25: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:28: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:28: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:28: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:31: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:31: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:31: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:34: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:34: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:34: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:37: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:37: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:37: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:40: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:40: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:40: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:43: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:43: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:43: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:46: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:46: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:46: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:49: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:49: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:49: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:52: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:52: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:52: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:56: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:56: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:56: PM2 log: App [revival-talk:0] online
+2026-04-26T08:20:59: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:20:59: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:20:59: PM2 log: App [revival-talk:0] online
+2026-04-26T08:21:02: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:21:02: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:21:02: PM2 log: App [revival-talk:0] online
+2026-04-26T08:21:05: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:21:05: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:21:05: PM2 log: App [revival-talk:0] online
+2026-04-26T08:21:08: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:21:08: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:21:08: PM2 log: App [revival-talk:0] online
+2026-04-26T08:21:11: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:21:11: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:21:11: PM2 log: App [revival-talk:0] online
+2026-04-26T08:21:14: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:21:14: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:21:14: PM2 log: App [revival-talk:0] online
+2026-04-26T08:21:17: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:21:17: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:21:17: PM2 log: App [revival-talk:0] online
+2026-04-26T08:21:20: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:21:20: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:21:20: PM2 log: App [revival-talk:0] online
+2026-04-26T08:21:23: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:21:23: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:21:23: PM2 log: App [revival-talk:0] online
+2026-04-26T08:21:26: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:21:26: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:21:26: PM2 log: App [revival-talk:0] online
+2026-04-26T08:21:29: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:21:29: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:21:29: PM2 log: App [revival-talk:0] online
+2026-04-26T08:21:33: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:21:33: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:21:33: PM2 log: App [revival-talk:0] online
+2026-04-26T08:21:36: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:21:36: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:21:36: PM2 log: App [revival-talk:0] online
+2026-04-26T08:21:39: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:21:39: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:21:39: PM2 log: App [revival-talk:0] online
+2026-04-26T08:21:41: PM2 log: Stopping app:revival-talk id:0
+2026-04-26T08:21:41: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:21:41: PM2 log: pid=60557 msg=process killed
+2026-04-26T08:21:41: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:21:41: PM2 log: App [revival-talk:0] online
+2026-04-26T08:26:05: PM2 log: Stopping app:revival-talk id:0
+2026-04-26T08:26:05: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-04-26T08:26:05: PM2 log: pid=60586 msg=process killed
+2026-04-26T08:26:05: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:26:05: PM2 log: App [revival-talk:0] online
+2026-04-26T08:33:00: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGKILL]
+2026-04-26T08:33:00: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:33:00: PM2 log: App [revival-talk:0] online
+2026-04-26T08:34:02: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGKILL]
+2026-04-26T08:34:02: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:34:02: PM2 log: App [revival-talk:0] online
+2026-04-26T08:39:31: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGKILL]
+2026-04-26T08:39:31: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T08:39:31: PM2 log: App [revival-talk:0] online
+2026-04-26T09:08:38: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGKILL]
+2026-04-26T09:08:38: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-26T09:08:38: PM2 log: App [revival-talk:0] online
+2026-04-27T09:48:06: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGKILL]
+2026-04-27T09:48:06: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-27T09:48:06: PM2 log: App [revival-talk:0] online
+2026-04-27T09:48:06: PM2 error: Error caught while calling pidusage
+2026-04-27T09:48:06: PM2 error: Error: ESRCH: no such process, read
+2026-04-27T10:57:08: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGKILL]
+2026-04-27T10:57:08: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-27T10:57:08: PM2 log: App [revival-talk:0] online
+2026-04-27T11:33:09: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGKILL]
+2026-04-27T11:33:09: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-27T11:33:09: PM2 log: App [revival-talk:0] online
+2026-04-27T11:46:50: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGKILL]
+2026-04-27T11:46:50: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-27T11:46:50: PM2 log: App [revival-talk:0] online
+2026-04-27T11:52:14: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGKILL]
+2026-04-27T11:52:14: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-27T11:52:14: PM2 log: App [revival-talk:0] online
+2026-04-27T11:55:24: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGKILL]
+2026-04-27T11:55:24: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-27T11:55:25: PM2 log: App [revival-talk:0] online
+2026-04-27T11:56:04: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGKILL]
+2026-04-27T11:56:04: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-04-27T11:56:04: PM2 log: App [revival-talk:0] online
+2026-05-02T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-02T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.0
+2026-05-02T15:58:47: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGKILL]
+2026-05-02T15:58:47: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-05-02T15:58:47: PM2 log: App [revival-talk:0] online
+2026-05-02T15:59:41: PM2 log: Stopping app:revival-talk id:0
+2026-05-02T15:59:41: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-05-02T15:59:41: PM2 log: pid=106327 msg=process killed
+2026-05-02T16:01:09: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-05-02T16:01:09: PM2 log: App [revival-talk:0] online
+2026-05-02T16:02:27: PM2 log: Stopping app:revival-talk id:0
+2026-05-02T16:02:27: PM2 log: pid=106439 msg=failed to kill - retrying in 100ms
+2026-05-02T16:02:27: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-05-02T16:02:27: PM2 log: pid=106439 msg=process killed
+2026-05-02T16:06:05: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-05-02T16:06:05: PM2 log: App [revival-talk:0] online
+2026-05-03T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-03T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-04T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-04T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-05T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-05T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-06T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-06T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-06T14:10:14: PM2 log: Stopping app:revival-talk id:0
+2026-05-06T14:10:15: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-05-06T14:10:15: PM2 log: pid=106602 msg=process killed
+2026-05-06T14:23:09: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-05-06T14:23:09: PM2 log: App [revival-talk:0] online
+2026-05-06T15:37:41: PM2 log: Stopping app:revival-talk id:0
+2026-05-06T15:37:41: PM2 log: App [revival-talk:0] exited with code [0] via signal [SIGINT]
+2026-05-06T15:37:42: PM2 log: pid=138005 msg=process killed
+2026-05-06T15:41:06: PM2 log: App [revival-talk:0] starting in -fork mode-
+2026-05-06T15:41:06: PM2 log: App [revival-talk:0] online
+2026-05-07T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-07T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-08T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-08T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-09T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-09T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-10T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-10T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-11T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-11T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-12T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-12T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-13T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-13T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-14T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-14T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-15T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-15T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-16T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-16T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-17T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-17T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-18T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-18T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-19T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-19T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
+2026-05-20T08:19:48: PM2 log: [PM2] This PM2 is not UP TO DATE
+2026-05-20T08:19:48: PM2 log: [PM2] Upgrade to version 7.0.1
